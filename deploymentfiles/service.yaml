@@ -1,7 +1,7 @@
 apiVersion: v1
 kind: Service
 metadata:
-  name: tomcat-svc
+  name: facebook-svc
 spec:
   type: LoadBalancer
   selector:
